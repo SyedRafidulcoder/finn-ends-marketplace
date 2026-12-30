@@ -1,0 +1,13 @@
+{
+  "name": "finn-ends-marketplace",
+  "owner": {
+    "name": "SyedRafidulcoder"
+  },
+  "plugins": [
+    {
+      "name": "finn-ends",
+      "source": "./plugins/finn-ends",
+      "description": "Make animated explainer videos in the Ends style - a one-colour ball pen doodle hero (\"YOU\") inside a thick-ink, halftone comic world, with a dry second-person story, word-timed jokes, sound and mix."
+    }
+  ]
+}
